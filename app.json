@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Gestion ServiWash",
+    "slug": "AppGestionCarwash",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#021e44",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.kocampo.AppGestionCarwash"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-sqlite",
+      "./plugins/with-cmake-version",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#021e44",
+          "image": "./assets/splash-logo.png",
+          "imageWidth": 220
+        }
+      ]
+    ]
+  }
+}
